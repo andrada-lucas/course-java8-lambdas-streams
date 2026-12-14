@@ -16,7 +16,7 @@ A comprehensive collection of hands-on Java projects, modules, and exercises des
   - `java.util.function` (Predicates, Functions, Consumers, Suppliers)
   - `java.util.stream` (Stream API for declarative data processing)
   - `java.util.Optional` (Null-safe operations)
-- **Tools & Environment:** Eclipse / IntelliJ IDEA, Git
+- **Tools & Environment:** Eclipse / IntelliJ IDEA, Cursor, OpenCode, Git
 
 ---
 
@@ -59,7 +59,7 @@ This repository is organized into several progressive practice modules:
 
 ### Prerequisites
 - Java Development Kit (JDK) 8 or higher
-- IDE (Eclipse, IntelliJ IDEA, or VS Code)
+- IDE (Eclipse, IntelliJ IDEA, Cursor, OpenCode, or VS Code)
 
 ### Running Projects
 Navigate into any module directory and execute the main classes or tests.
