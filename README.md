@@ -43,7 +43,6 @@ This repository is organized into several progressive practice modules covering 
 
 ### Prerequisites
 - Java 8 or higher
-- IDE (Eclipse, IntelliJ IDEA, or VS Code)
 
 ### Running Projects
 Navigate into any module directory and execute the main classes or tests.
