@@ -1,12 +1,28 @@
-# Java 8: Lambdas, Streams & Functional Programming - Practice & Course Projects 🚀
+# Java 8: Lambdas, Streams & Functional Programming 🚀
+
+[![Java](https://img.shields.io/badge/Java-8%2B-orange.svg)](https://www.oracle.com/java/)
+[![Functional Programming](https://img.shields.io/badge/Paradigm-Functional%20Programming-blue.svg)](https://en.wikipedia.org/wiki/Functional_programming)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A comprehensive collection of hands-on Java projects, modules, and exercises designed to master **Java 8 functional programming features**, including **Lambdas**, **Streams**, **Optional**, **Higher-Order Functions**, and **Method References**.
 
 ---
 
+## 🛠️ Tech Stack & Technologies
+
+- **Language:** Java 8+
+- **Paradigm:** Functional Programming & Object-Oriented Programming (OOP)
+- **Core APIs:** 
+  - `java.util.function` (Predicates, Functions, Consumers, Suppliers)
+  - `java.util.stream` (Stream API for declarative data processing)
+  - `java.util.Optional` (Null-safe operations)
+- **Tools & Environment:** Eclipse / IntelliJ IDEA, Git
+
+---
+
 ## 🚀 Repository Modules
 
-This repository is organized into several progressive practice modules covering core Java 8 concepts:
+This repository is organized into several progressive practice modules:
 
 1. **`lambda`**
    - **Description**: Introduction to lambda expressions and functional interfaces.
@@ -32,17 +48,18 @@ This repository is organized into several progressive practice modules covering 
 
 ## 💡 Key Concepts & Technical Skills
 
-- **Functional Programming**: Lambdas, functional interfaces (`Predicate`, `Function`, `Consumer`, `Supplier`).
+- **Functional Programming**: Lambdas, functional interfaces, method references.
 - **Data Processing**: Stream API pipeline, filtering, mapping, and reducing.
 - **Null Safety**: Defensive programming with `Optional`.
-- **Code Readability**: Concise code structure and method references.
+- **Code Cleanliness**: Concise syntax and modern Java idioms.
 
 ---
 
 ## 🛠️ Getting Started
 
 ### Prerequisites
-- Java 8 or higher
+- Java Development Kit (JDK) 8 or higher
+- IDE (Eclipse, IntelliJ IDEA, or VS Code)
 
 ### Running Projects
 Navigate into any module directory and execute the main classes or tests.
